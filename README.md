@@ -19,7 +19,7 @@ This project explores ER patient data (Jan–Mar) to uncover patterns in patient
 ```
 
 ## Dashboard Preview
-![Dashboard Preview](dashboard-preview.png)
+![Dashboard Preview](image/dashboard-preview.png)
 
 
 
